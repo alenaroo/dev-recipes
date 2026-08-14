@@ -27,7 +27,7 @@ import "./headers.css";
 export function HeaderAuth() {
   const { user, login, logout } = useAuth();
   const [open, setOpen] = useState(false);
-  const [page, setPage] = useState("pricing");
+  const [page, setPage] = useState("discover");
 
   const userButtons = (
     <>
@@ -59,13 +59,7 @@ export function HeaderAuth() {
 
   const { isTabletDown } = useMediaQuery();
 
-  const navItems = [
-    "Pricing",
-    "Solutions",
-    "Community",
-    "Resources",
-    "Contact",
-  ];
+  const navItems = ["Recipes", "Ingredients", "Discover"];
 
   const navigation = (
     <Navigation direction={isTabletDown ? "column" : "row"}>
